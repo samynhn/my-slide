@@ -3,10 +3,22 @@
     {
       "id": "world-action-model",
       "name": "World Action Model",
-      "icon": { "type": "emoji", "value": "🤖" }
+      "icon": {
+        "type": "emoji",
+        "value": "🤖"
+      }
+    },
+    {
+      "id": "liteca",
+      "name": "LiteCa",
+      "icon": {
+        "type": "emoji",
+        "value": "⚡"
+      }
     }
   ],
   "assignments": {
-    "world-action-model": "world-action-model"
+    "world-action-model": "world-action-model",
+    "liteca": "liteca"
   }
 }
